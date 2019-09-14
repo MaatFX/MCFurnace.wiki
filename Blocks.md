@@ -1,11 +1,14 @@
+***
 There are two types of blocks
 
 - Furnace
 - Generator
 
+***
 # Furnace
 
 They are faster than the vanilla furnaces and have an enhanced output 
+
 
 ## - The basic furnace
 
@@ -14,9 +17,4 @@ They are faster than the vanilla furnaces and have an enhanced output
 
 ### How to craft it ?
 
-![](https://media.forgecdn.net/attachments/258/898/iron_furnace_craft.png)
-
-
-
-
-
+***
