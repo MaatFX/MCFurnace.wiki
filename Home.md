@@ -1,6 +1,6 @@
 This is the official MCFurnace wiki 
 
-This mod provides several new blocks to increase your productivity.
+This mod provides several new blocks to increase your productivity such as new furnaces or block generators
 
 See the other sections for more details about how to use this mod.
 
