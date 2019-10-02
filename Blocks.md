@@ -26,7 +26,7 @@ in a crafting table, surrounds the vanilla furnace with 8 iron ingots
 
 **How to craft it ?**
 
-in a crafting table, put 3 iron blocks in the 3 bottom slots, 1 basic furnace in the middle slot and fill the other slots with gold ingots
+in a crafting table, put 3 gold blocks in the 3 bottom slots, 1 basic furnace in the middle slot and fill the other slots with gold ingots
 
 ## The diamond furnace
 
@@ -35,7 +35,7 @@ in a crafting table, put 3 iron blocks in the 3 bottom slots, 1 basic furnace in
 
 **How to craft it ?**
 
-in a crafting table, put 3 gold blocks in the 3 bottom slots, 1 gold furnace in the middle slot and fill the other slots with diamonds
+in a crafting table, put 3 diamond blocks in the 3 bottom slots, 1 gold furnace in the middle slot and fill the other slots with diamonds
 
 ***
 
